@@ -1,6 +1,6 @@
 # Vidhata: Privacy Policy
 
-**Effective date:** 19 December 2026 (version 1.0)
+**Effective date:** 22 December 2026 (version 1.1)
 **App:** Vidhata: Vedic Astrology (Android package `com.s0ulsh3ll.vidhata`)
 **Developer:** Rishabh Dahiya (S0ulSh3ll)
 **Contact:** rishabhdahiya.work@gmail.com
@@ -18,7 +18,7 @@ This policy explains what information Vidhata ("the app", "we") handles, why, an
 ## What stays on your device
 
 - **Charts you save:** name, gender, birth date, time, place and time zone, plus any tags and notes you add.
-- **Your settings:** language, chart style, ayanamsa and other calculation choices, the place used for Today, and lesson progress.
+- **Your settings:** language, chart style, ayanamsa and other calculation choices, the place used for Today, reminder choices, and lesson progress.
 - **Files you create:** when you share or save a chart image or PDF report, the app makes the file on your device. Images you save go to your phone's Pictures/Vidhata folder. Copies made only for sharing are kept in the app's private cache and deleted automatically after a day.
 - **Import and export:** when you export charts or import a chart file, you choose the file with Android's file picker. The app reads or writes only that file.
 - **Ask AI:** this tab copies a question about your chart to your clipboard, only when you tap copy. Vidhata does not send it anywhere; you decide where to paste it.
@@ -43,6 +43,7 @@ Your birth details, charts and notes are never shared with AdMob. In the EEA, th
 - **Internet** and **network state**: used only to load ads.
 - **Advertising ID**: used by Google AdMob as described above.
 - **Storage** (Android 9 and older only): used to save chart images to your Pictures folder.
+- **Notifications** and **run at startup**: used only if you turn on reminders in Settings (for example Rahu kaal or chandrashtama). The reminder times are worked out on your device, and the app re-sets them after the phone restarts. Nothing is sent anywhere.
 
 The app does not read your contacts, location, camera or microphone, and reads no files except the ones you pick.
 
